@@ -1,0 +1,37 @@
+body{
+    margin: 0;
+    background-color: hotpink;
+    font-family: 'Courier New', Courier, monospace;
+}
+.services{
+    padding: 10px 20px;
+    text-align: center;
+}
+.services h1{
+    color:black;
+    padding-bottom: 30px;
+}
+.services-container{
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+.service-card{
+    background-color: lightblue;
+    width: 374px;
+    padding: 34px;
+    border-radius: 18px;
+    box-shadow:5px 5px 10px black;
+    transform: transform 0.7s;
+}
+.service-card:hover{
+    transform: translate(-18px);
+}
+.service-card h2{
+    color: rgb(0, 147, 192);
+}
+.service-card p{
+    font-size: 15px;
+    color-scheme: black;
+}
